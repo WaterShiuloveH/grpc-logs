@@ -72,11 +72,10 @@ Create a simple Python gRPC server that exposes a basic RPC endpoint and uses se
 ## Verification Commands
 
 ```sh
-python -m venv .venv
+python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
 python -m grpc_tools.protoc -I proto --python_out=. --grpc_python_out=. proto/logs.proto
 python server.py
 python client.py
 ```
-

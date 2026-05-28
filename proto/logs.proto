@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+package logs;
+
+service LogService {
+  rpc SendLog (LogRequest) returns (LogResponse);
+}
+
+message LogRequest {
+  string level = 1;
+  string message = 2;
+  string source = 3;
+}
+
+message LogResponse {
+  bool accepted = 1;
+  string message = 2;
+}
